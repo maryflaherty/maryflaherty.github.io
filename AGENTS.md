@@ -35,6 +35,8 @@ No custom domain (she decided "not now", Nov 2026). Hosting costs nothing.
 - No university logo or seal. Name, title, department in words are fine.
 - No CV download for now. No photo of her for now. No lab phone number. No grant numbers.
 - No exact Phish show dates or setlists — summary stats only.
+- Phish numbers (Dec 2026): 108 shows total; year/month charts cover 105 dated shows; song and venue stats come from the 103 shows in her detailed log. When she adds a show, update the total, the year and month bars (and their aria-labels), and the Home page frame.
+- Plain-language summaries on Publications come from each paper's published abstract; she reviews them before publishing.
 - Public emails: maryflah@illinois.edu and child-SRL@illinois.edu.
 - Some of her paintings are left off on purpose for privacy; ask her before adding any new painting.
 

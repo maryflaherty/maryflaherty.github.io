@@ -297,6 +297,11 @@ figure { margin: 0; }
 .pubs .yr { font-family: var(--display); color: var(--brass); font-size: 1.15rem; font-weight: 600; }
 .pubs .title { font-weight: 600; color: var(--ink); }
 .pubs .meta { grid-column: 2; color: var(--muted); font-size: 0.93rem; }
+.pubs .plain {
+  grid-column: 2; margin-top: 0.5rem; padding: 0.6rem 0.9rem; max-width: 46rem;
+  border-left: 3px solid var(--teal); background: rgba(95, 191, 179, 0.08); color: var(--ink); font-size: 0.97rem;
+}
+.pubs .plain b { color: var(--teal); font-weight: 600; }
 .tag {
   display: inline-block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em;
   border: 1px solid var(--copper); color: var(--copper); padding: 0 0.4rem; border-radius: 2px; margin-left: 0.4rem;
@@ -304,7 +309,7 @@ figure { margin: 0; }
 }
 @media (max-width: 560px) {
   .pubs li { grid-template-columns: 1fr; }
-  .pubs .meta { grid-column: 1; }
+  .pubs .meta, .pubs .plain { grid-column: 1; }
 }
 
 /* --------------------------------------------------------------------------
@@ -432,3 +437,5 @@ figure { margin: 0; }
 .shelf--now .book:nth-child(2) { margin-top: 3rem; }
 .shelf--now .book:nth-child(3) { background: #24485a; height: 14.5rem; margin-top: 2rem; }
 .shelf--now .book:nth-child(4) { background: #3b2e5a; height: 16rem; margin-top: 0.5rem; }
+.shelf--now .book:nth-child(5) { background: #2c4a33; height: 15.5rem; margin-top: 1rem; }
+.shelf--now .book:nth-child(6) { background: #6b1f2a; height: 13rem; margin-top: 3.5rem; }
